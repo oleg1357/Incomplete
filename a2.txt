@@ -1,0 +1,66 @@
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:50:	public async Task<ActionResult<GenericResponse>> ConfirmationsGet([Description(WebUtilities.BotNamesParameterDescription)] string botNames, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:51:		ArgumentException.ThrowIfNullOrEmpty(botNames);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:52:
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:75:	public async Task<ActionResult<GenericResponse>> ConfirmationsPost([Description(WebUtilities.BotNamesParameterDescription)] string botNames, [FromBody] TwoFactorAuthenticationConfirmationsRequest request, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:76:		ArgumentException.ThrowIfNullOrEmpty(botNames);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Controllers\Api\TwoFactorAuthenticationController.cs:77:		ArgumentNullException.ThrowIfNull(request);
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:41:public sealed class TwoFactorAuthenticationConfirmationsRequest {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:42:	[Description("Specifies the target action, whether we should accept the confirmations (true), or decline them (false)")]
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:43:	[JsonInclude]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:55:	public EMobileConfirmationType? AcceptedType { get; private init; }
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:56:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\IPC\Requests\TwoFactorAuthenticationConfirmationsRequest.cs:57:	[Description($"A helper property which works the same as {nameof(AcceptedCreatorIDs)} but with values written as strings - for javascript compatibility purposes. Use either this one, or {nameof(AcceptedCreatorIDs)}, not both")]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\EBotUserAccess.cs:29:public enum EBotUserAccess : byte {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\EBotUserAccess.cs:30:	None,
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\EBotUserAccess.cs:31:	FamilySharing = 10,
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:33:public sealed class Confirmation {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:34:	[JsonInclude]
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:35:	[JsonPropertyName("type")]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:37:	public EMobileConfirmationType ConfirmationType { get; private init; }
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:38:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:39:	[JsonInclude]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:41:	public string? ConfirmationTypeName { get; private init; }
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:42:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Data\Confirmation.cs:43:	[JsonInclude]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiHandler.cs:490:	public async Task<string?> GetTradeToken(CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiHandler.cs:491:		if (Client == null) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiHandler.cs:492:			throw new InvalidOperationException(nameof(Client));
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiWebHandler.cs:104:	public async Task<(bool Success, bool RequiresMobileConfirmation)> AcceptTradeOffer(ulong tradeID, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiWebHandler.cs:105:		ArgumentOutOfRangeException.ThrowIfZero(tradeID);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\ArchiWebHandler.cs:106:
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\BotCredentialsProvider.cs:49:	public async Task<bool> AcceptDeviceConfirmationAsync() {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\BotCredentialsProvider.cs:50:		if (Program.Service || (ASF.GlobalConfig?.Headless ?? GlobalConfig.DefaultHeadless)) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Integration\BotCredentialsProvider.cs:51:			// In headless/service mode, we always fallback to the code instead, as user can't confirm future popup from the next login procedure, and we never wait for current one
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:145:	public async Task<(bool Success, IReadOnlyCollection<Confirmation>? Confirmations, string Message)> GetConfirmations(CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:146:		if (Bot.BotDatabase.MobileAuthenticator == null) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:147:			return (false, null, Strings.BotNoASFAuthenticator);
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:221:	public async Task<(bool Success, IReadOnlyCollection<Confirmation>? HandledConfirmations, string Message)> HandleTwoFactorAuthenticationConfirmations(bool accept, EMobileConfirmationType? acceptedType = null, IReadOnlyCollection<ulong>? acceptedCreatorIDs = null, bool waitIfNeeded = false, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:222:		if (Bot.BotDatabase.MobileAuthenticator == null) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:223:			return (false, null, Strings.BotNoASFAuthenticator);
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:424:	public async Task<(bool Success, string Message)> SendInventory(IReadOnlyCollection<Asset> items, ulong targetSteamID = 0, string? tradeToken = null, string? customMessage = null, ushort itemsPerTrade = Trading.MaxItemsPerTrade, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:425:		if ((items == null) || (items.Count == 0)) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:426:			throw new ArgumentNullException(nameof(items));
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:486:	public async Task<(bool Success, string Message)> SendInventory(uint appID = Asset.SteamAppID, ulong contextID = Asset.SteamCommunityContextID, ulong targetSteamID = 0, string? tradeToken = null, string? customMessage = null, Func<Asset, bool>? filterFunction = null, ushort itemsPerTrade = Trading.MaxItemsPerTrade, CancellationToken cancellationToken = default) {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:487:		ArgumentOutOfRangeException.ThrowIfZero(appID);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Interaction\Actions.cs:488:		ArgumentOutOfRangeException.ThrowIfZero(contextID);
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:110:	public const string? DefaultSteamTradeToken = null;
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:111:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:112:	[PublicAPI]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:316:	public string? SteamTradeToken { get; init; } = DefaultSteamTradeToken;
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:317:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:318:	[JsonDisallowNull]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:461:	public bool ShouldSerializeSteamTradeToken() => !Saving || (SteamTradeToken != DefaultSteamTradeToken);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:462:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Steam\Storage\BotConfig.cs:463:	[UsedImplicitly]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:57:	public const byte DefaultConfirmationsLimiterDelay = 10;
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:58:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:59:	[PublicAPI]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:210:	public byte ConfirmationsLimiterDelay { get; init; } = DefaultConfirmationsLimiterDelay;
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:211:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:212:	[JsonInclude]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:384:	public bool ShouldSerializeConfirmationsLimiterDelay() => !Saving || (ConfirmationsLimiterDelay != DefaultConfirmationsLimiterDelay);
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:385:
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Storage\GlobalConfig.cs:386:	[UsedImplicitly]
+> C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Web\Responses\HtmlDocumentResponse.cs:34:public sealed class HtmlDocumentResponse : BasicResponse, IDisposable {
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Web\Responses\HtmlDocumentResponse.cs:35:	[PublicAPI]
+  C:\Users\user\Documents\GitHub\Incomplete\ArchiSteamFarm\ArchiSteamFarm\Web\Responses\HtmlDocumentResponse.cs:36:	public IDocument? Content { get; }
